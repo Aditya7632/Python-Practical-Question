@@ -1,0 +1,2 @@
+
+characters = len(content)
